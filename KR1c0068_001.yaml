@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1c0068/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 毛詩譜注毛詩出自子夏授高行子高行子授薛蒼子薛蒼子授帛妙子帛妙子授河間人大毛公毛公為詩故訓傳於家以授趙人小毛公小毛公為河間獻王博士以不在漢朝故不列於學一云子夏傳曾申申傳魏人李克克傳魯人孟仲子孟仲子傳根牟子根牟子傳趙人孫卿子孫卿子傳魯人大毛公漢書儒林傳云毛公趙人治詩為河間獻王博士授同國貫長公長公授解延年延年授虢徐敖敖授九江陳俠或云陳俠傳謝曼卿
+  hash: sha256:dcb61dcc67bbe83f75c66e45017cbc7a34018d72adaeb861ddc71b0c067c2cef
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1c0068_CHANT_001-1a.1-h}
+metadata:
+  title: 毛詩譜注一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR1c0068.xml
+hash: sha256:c77651e502a8c0550291e04b2c52b0e37c9f85aff31f13a60d7c9119c6684680

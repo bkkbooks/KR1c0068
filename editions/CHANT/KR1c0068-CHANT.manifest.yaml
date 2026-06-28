@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR1c0068/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR1c0068/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 毛詩譜注一卷
+  identifiers:
+    krp: KR1c0068
+  tags:
+    kr-categories: KR1c
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1c0068.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR1c0068_001-CHANT.yaml, hash: 'sha256:c77651e502a8c0550291e04b2c52b0e37c9f85aff31f13a60d7c9119c6684680'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1c0068_001-CHANT.markers.yaml, hash: 'sha256:5e4b4d96c4a444e66633970b456d2513afd72f0f1debe634f0ac3e1c70bcafe5'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR1c0068_CHANT_001-1a.1-h, span: [body, 0, 170]}
+  label: 毛詩譜注
+  type: section
+  level: 1
+hash: sha256:70bb6c9923bdef976f9bd1b23697ffb7652345c7a114404e4dad616b49945a1e
